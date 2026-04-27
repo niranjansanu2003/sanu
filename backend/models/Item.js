@@ -7,6 +7,11 @@ const itemSchema = new mongoose.Schema(
       required: [true, "Item name is required"],
       trim: true,
     },
+     address: {
+      type: String,
+      required: [true, "Address is required"],
+      trim: true,
+    },
     category: {
       type: String,
       required: [true, "Category is required"],
